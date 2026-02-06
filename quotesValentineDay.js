@@ -12,9 +12,6 @@ const roseDay = [
   `You are my heart, my soul, my everything,
   With you, my life is forever spring.
   Happy Valentine's Day, darling!`,
-  `तुम मेरे दिल की धड़कन हो,
-  तुम मेरी ज़िंदगी का सहारा हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
   `You are my today, tomorrow, and forever,
   My love for you will never waver.
   Happy Valentine's Day, sweetheart!`,
@@ -24,9 +21,6 @@ const roseDay = [
   `You are my dream come true,
   My forever Valentine, only you.
   Happy Valentine's Day, darling!`,
-  `तुम मेरे प्यार की पहचान हो,
-  तुम मेरी ज़िंदगी का अरमान हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
   `You are the melody in my heart,
   The reason my world feels like art.
   Happy Valentine's Day, sweetheart!`,
@@ -39,9 +33,6 @@ const roseDay = [
   `You are my heart’s greatest treasure,
   A love beyond any measure.
   Happy Valentine's Day, sweetheart!`,
-  `तुम मेरे दिल की खुशी हो,
-  तुम मेरी ज़िंदगी की मंज़िल हो।
-  हैप्पी वैलेंटाइन डे, मेरी जान!`,
   `You are my forever Valentine,
   The one who makes my heart align.
   Happy Valentine's Day, my love!`,

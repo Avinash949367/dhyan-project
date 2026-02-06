@@ -11,115 +11,159 @@
 </head>
 
 <body>
-    <div class="main">
-        <h2>* Choose the day *</h2>
-        <div class="container">
-            <a href="rose.html" class="day-link" data-date="2025-02-07">
-                <div class="rose-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/jmeofbeb.json" trigger="hover"></lord-icon>
+    <!-- Loading Overlay - Will hide after 3 seconds -->
+    <div class="loading-overlay" id="loadingOverlay"></div>
+    
+    <!-- Background music - autoplay after 3 seconds -->
+    <audio id="backgroundMusic" loop>
+        <source src="./assets/music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+    
+    <!-- Main Content - Hidden initially -->
+    <div class="main-content" id="mainContent" style="display: none;">
+        <div class="main">
+            <h2>* Choose the day *</h2> 
+            <div class="container">
+                <a href="rose.html" class="day-link" data-date="2026-02-07">
+                    <div class="rose-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/jmeofbeb.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Rose Day</h1>
+                            <p class="date">Feb 07</p>
+                            <div class="countdown" id="countdown-rose"></div>
+                        </div>
                     </div>
-                    <div class="info">
-                        <h1 class="day-name">Rose Day</h1>
-                        <p class="date">Feb 07</p>
-                        <div class="countdown" id="countdown-rose"></div>
+                </a>
+                <a href="propose.html" class="day-link" data-date="2026-02-08">
+                    <div class="propose-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Propose Day</h1>
+                            <p class="date">Feb 08</p>
+                            <div class="countdown" id="countdown-propose"></div>
+                        </div>
                     </div>
-                </div>
-            </a>
-            <a href="propose.html" class="day-link" data-date="2025-02-08">
-                <div class="propose-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
+                </a>
+                <a href="chocolate.html" class="day-link" data-date="2026-02-09">
+                    <div class="chocolate-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/mlxonlmo.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Chocolate Day</h1>
+                            <p class="date">Feb 09</p>
+                            <div class="countdown" id="countdown-chocolate"></div>
+                        </div>
                     </div>
-                    <div class="info">
-                        <h1 class="day-name">Propose Day</h1>
-                        <p class="date">Feb 08</p>
-                        <div class="countdown" id="countdown-propose"></div>
+                </a>
+                <a href="teddy.html" class="day-link" data-date="2026-02-10">
+                    <div class="teddy-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/mlxonlmo.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Teddy Day</h1>
+                            <p class="date">Feb 10</p>
+                            <div class="countdown" id="countdown-teddy"></div>
+                        </div>
                     </div>
-                </div>
-            </a>
-            <a href="chocolate.html" class="day-link" data-date="2025-02-09">
-                <div class="chocolate-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/mlxonlmo.json" trigger="hover"></lord-icon>
+                </a>
+                <a href="promise.html" class="day-link" data-date="2026-02-11">
+                    <div class="promise-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/ibufipbp.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Promise Day</h1>
+                            <p class="date">Feb 11</p>
+                            <div class="countdown" id="countdown-promise"></div>
+                        </div>
                     </div>
-                    <div class="info">
-                        <h1 class="day-name">Chocolate Day</h1>
-                        <p class="date">Feb 09</p>
-                        <div class="countdown" id="countdown-chocolate"></div>
+                </a>
+                <a href="hug.html" class="day-link" data-date="2026-02-12">
+                    <div class="hug-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Hug Day</h1>
+                            <p class="date">Feb 12</p>
+                            <div class="countdown" id="countdown-hug"></div>
+                        </div>
                     </div>
-                </div>
-            </a>
-            <a href="teddy.html" class="day-link" data-date="2025-02-10">
-                <div class="teddy-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/mlxonlmo.json" trigger="hover"></lord-icon>
+                </a>
+                <a href="kiss.html" class="day-link" data-date="2026-02-13">
+                    <div class="kis-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Kiss Day</h1>
+                            <p class="date">Feb 13</p>
+                            <div class="countdown" id="countdown-kiss"></div>
+                        </div>
                     </div>
-                    <div class="info">
-                        <h1 class="day-name">Teddy Day</h1>
-                        <p class="date">Feb 10</p>
-                        <div class="countdown" id="countdown-teddy"></div>
+                </a>
+                <a href="valentine.html" class="day-link" data-date="2026-02-14">
+                    <div class="valentine-day day">
+                        <div class="icon">
+                            <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
+                        </div>
+                        <div class="info">
+                            <h1 class="day-name">Valentine Day</h1>
+                            <p class="date">Feb 14</p>
+                            <div class="countdown" id="countdown-valentine"></div>
+                        </div>
                     </div>
-                </div>
-            </a>
-            <a href="promise.html" class="day-link" data-date="2025-02-11">
-                <div class="promise-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/ibufipbp.json" trigger="hover"></lord-icon>
-                    </div>
-                    <div class="info">
-                        <h1 class="day-name">Promise Day</h1>
-                        <p class="date">Feb 11</p>
-                        <div class="countdown" id="countdown-promise"></div>
-                    </div>
-                </div>
-            </a>
-            <a href="hug.html" class="day-link" data-date="2025-02-12">
-                <div class="hug-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
-                    </div>
-                    <div class="info">
-                        <h1 class="day-name">Hug Day</h1>
-                        <p class="date">Feb 12</p>
-                        <div class="countdown" id="countdown-hug"></div>
-                    </div>
-                </div>
-            </a>
-            <a href="kiss.html" class="day-link" data-date="2025-02-13">
-                <div class="kis-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
-                    </div>
-                    <div class="info">
-                        <h1 class="day-name">Kiss Day</h1>
-                        <p class="date">Feb 13</p>
-                        <div class="countdown" id="countdown-kiss"></div>
-                    </div>
-                </div>
-            </a>
-            <a href="valentine.html" class="day-link" data-date="2025-02-14">
-                <div class="valentine-day day">
-                    <div class="icon">
-                        <lord-icon src="https://cdn.lordicon.com/etgnxeer.json" trigger="hover"></lord-icon>
-                    </div>
-                    <div class="info">
-                        <h1 class="day-name">Valentine Day</h1>
-                        <p class="date">Feb 14</p>
-                        <div class="countdown" id="countdown-valentine"></div>
-                    </div>
-                </div>
-            </a>
-        </div>
-        <div class="copyright-container">
-            <h3 class="copyright">Created with ❤️ by <a id="instagramProfileLink" href="#" target="_blank"><span id="instagramProfileName"></span></a></h3>
+                </a>
+            </div>
+            <div class="copyright-container">
+                <h3 class="copyright">Created with ❤️ by <a id="instagramProfileLink" href="#" target="_blank"><span id="instagramProfileName"></span></a></h3>
+            </div>
         </div>
     </div>
 
     <script src="https://cdn.lordicon.com/lordicon.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function () {
-            // Fetch config.json and update Instagram profile link
+            // Get elements
+            const loadingOverlay = document.getElementById('loadingOverlay');
+            const mainContent = document.getElementById('mainContent');
+            const backgroundMusic = document.getElementById('backgroundMusic');
+            
+            // Show only the background for 3 seconds
+            setTimeout(() => {
+                // Hide loading overlay
+                loadingOverlay.style.display = 'none';
+                
+                // Show main content
+                mainContent.style.display = 'block';
+                
+                // Start playing background music after 3 seconds
+                setTimeout(() => {
+                    if (backgroundMusic) {
+                        backgroundMusic.play().catch(e => {
+                            console.log("Autoplay prevented. User interaction required:", e);
+                            // Music will play after user interacts with page
+                            document.addEventListener('click', function playMusicOnce() {
+                                backgroundMusic.play();
+                                document.removeEventListener('click', playMusicOnce);
+                            });
+                        });
+                    }
+                }, 100); // Small delay after showing content
+                
+                // Store last visit time
+                localStorage.setItem('lastVisit', Date.now());
+                
+            }, 3000); // 3000ms = 3 seconds
+            
+            // Rest of your existing JavaScript code...
             fetch('config.json')
                 .then(response => response.json())
                 .then(data => {
@@ -165,7 +209,7 @@
                 });
             });
 
-            // Music playback logic
+            // Music playback logic for day links
             document.querySelectorAll('.day-link').forEach(link => {
                 link.addEventListener('click', function (event) {
                     window.parent.postMessage('startMusic', '*');
